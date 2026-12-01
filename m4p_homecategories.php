@@ -1,4 +1,5 @@
 <?php
+
 /**
  * m4p_homecategories
  *
@@ -72,7 +73,7 @@ class M4p_Homecategories extends Module
     {
         $options = array_map(
             fn (array $category): array => ['id_category' => (int) $category['id_category'], 'name' => $category['name']],
-            Category::getSimpleCategories((int) $this->context->language->id)
+            Category::getSimpleCategories((int) $this->context->language->id),
         );
 
         $helper = new HelperForm();
@@ -190,7 +191,7 @@ class M4p_Homecategories extends Module
                         'name' => $child['name'],
                         'link' => $link->getCategoryLink((int) $child['id_category'], $child['link_rewrite']),
                     ],
-                    Category::getChildren($id, $langId, true)
+                    Category::getChildren($id, $langId, true),
                 ),
             ];
         }
@@ -228,7 +229,7 @@ class M4p_Homecategories extends Module
             JOIN ' . _DB_PREFIX_ . 'category_product cp ON cp.id_category = c.id_category
             JOIN ' . _DB_PREFIX_ . 'product_shop ps ON ps.id_product = cp.id_product AND ps.id_shop = ' . $shopId . '
             WHERE top.id_parent = ' . $parentId . ' AND ps.active = 1 AND ps.visibility IN (\'both\', \'catalog\')
-            GROUP BY top.id_category'
+            GROUP BY top.id_category',
         );
 
         $counts = [];
