@@ -4,6 +4,19 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [2.1.0] - 2026-12-15
+
+### Added
+
+- The section title and the text of the link to the whole catalogue are set per language; empty hides them.
+- A tree of departments and their subcategories chooses what the section shows; a new category shows until it is
+  unticked.
+
+### Changed
+
+- New settings page: module header with state tiles (section shown, departments, departments with a photo),
+  Departments and Heading tabs, and a save bar that counts changed fields.
+
 ## [2.0.4] - 2026-11-27
 
 ### Added
