@@ -1,6 +1,6 @@
 <?php
 /**
- * m4p_homeabout
+ * m4p_homecategories
  *
  * @author    Modules4Presta <contact@modules4presta.io>
  * @copyright 2026 Nice Code sp. z o.o. (Modules4Presta)

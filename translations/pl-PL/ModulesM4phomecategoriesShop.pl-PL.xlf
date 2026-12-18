@@ -2,14 +2,6 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="views/templates/hook/categories.tpl" source-language="en-US" target-language="pl-PL" datatype="plaintext">
     <body>
-      <trans-unit id="a8567ec8887eb41c7870b3a624524a46">
-        <source>Catalogue</source>
-        <target state="final">Katalog</target>
-      </trans-unit>
-      <trans-unit id="c772300ff576b15a9cfb9aeefff97ead">
-        <source>Whole catalogue</source>
-        <target state="final">Cały katalog</target>
-      </trans-unit>
       <trans-unit id="45d8c9d22d17111f41065596e56520f7">
         <source>Everything in this department</source>
         <target state="final">Wszystko w dziale</target>

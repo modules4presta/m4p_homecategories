@@ -8,7 +8,7 @@
 /* Base layout of the section; a theme sets the type and colours. */
 .m4p-hc__head { display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; margin-bottom: 24px; }
 .m4p-hc__title { margin: 0; }
-.m4p-hc__all { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; white-space: nowrap; }
+.m4p-hc__all { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; white-space: nowrap; }
 .m4p-hc__grid { display: grid; grid-template-columns: repeat(var(--hc-columns, 3), minmax(0, 1fr)); overflow: hidden; border: 1px solid rgb(0 0 0 / .12); border-radius: 4px; background: #fff; }
 .m4p-hc__cell { display: grid; grid-template-columns: minmax(0, 1fr) 88px; grid-template-rows: auto 1fr; gap: 8px 16px; margin: 0 -1px -1px 0; padding: 24px; border-right: 1px solid rgb(0 0 0 / .12); border-bottom: 1px solid rgb(0 0 0 / .12); }
 .m4p-hc__name { margin: 0; font-size: 18px; line-height: 1.25; }

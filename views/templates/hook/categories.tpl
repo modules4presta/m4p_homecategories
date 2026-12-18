@@ -5,14 +5,18 @@
  * @copyright 2026 Nice Code sp. z o.o. (Modules4Presta)
  * @license   https://opensource.org/licenses/MIT MIT License
  *}
-<section class="m4p-hc" aria-labelledby="m4p-hc-title">
-  <div class="m4p-hc__head">
-    <h2 class="m4p-hc__title" id="m4p-hc-title">{l s='Catalogue' d='Modules.M4phomecategories.Shop'}</h2>
-    <a class="m4p-hc__all" href="{$m4p_hc_all_link|escape:'html':'UTF-8'}">
-      {l s='Whole catalogue' d='Modules.M4phomecategories.Shop'}
-      <svg class="m4p-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-    </a>
-  </div>
+<section class="m4p-hc"{if $m4p_hc_title} aria-labelledby="m4p-hc-title"{/if}>
+  {if $m4p_hc_title || $m4p_hc_link_text}
+    <div class="m4p-hc__head">
+      {if $m4p_hc_title}<h2 class="m4p-hc__title" id="m4p-hc-title">{$m4p_hc_title|escape:'html':'UTF-8'}</h2>{/if}
+      {if $m4p_hc_link_text}
+        <a class="m4p-hc__all" href="{$m4p_hc_all_link|escape:'html':'UTF-8'}">
+          {$m4p_hc_link_text|escape:'html':'UTF-8'}
+          <svg class="m4p-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      {/if}
+    </div>
+  {/if}
 
   <div class="m4p-hc__grid">
     {foreach from=$m4p_hc_departments item=department}

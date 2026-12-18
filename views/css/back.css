@@ -1,0 +1,19 @@
+/*
+ * m4p_homecategories
+ *
+ * @author    Modules4Presta <contact@modules4presta.io>
+ * @copyright 2026 Nice Code sp. z o.o. (Modules4Presta)
+ * @license   https://opensource.org/licenses/MIT MIT License
+ */
+.m4p-admin .m4p-hc-tree__list { margin: 0; padding: 0; list-style: none; border: 1px solid var(--m4p-line); background: var(--m4p-surface); }
+.m4p-admin .m4p-hc-tree__dept + .m4p-hc-tree__dept { border-top: 1px solid var(--m4p-line); }
+.m4p-admin .m4p-hc-tree__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--m4p-s1) var(--m4p-s4); padding: var(--m4p-s2) var(--m4p-s4); background: var(--m4p-sunken); }
+.m4p-admin .m4p-hc-tree__name span { font-weight: 600; }
+.m4p-admin .m4p-hc-tree__count { color: var(--m4p-muted); font-size: var(--m4p-fs-help); font-variant-numeric: tabular-nums; }
+.m4p-admin .m4p-hc-tree__subs { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 0 var(--m4p-s4); margin: 0; padding: var(--m4p-s2) var(--m4p-s4) var(--m4p-s2) calc(var(--m4p-s4) + 28px); list-style: none; }
+.m4p-admin .m4p-hc-tree__dept.is-off .m4p-hc-tree__subs { opacity: .5; }
+.m4p-admin .m4p-hc-tree + .m4p-help { margin-top: var(--m4p-s2); }
+
+@media (max-width: 767px) {
+  .m4p-admin .m4p-hc-tree__subs { grid-template-columns: minmax(0, 1fr); padding-left: calc(var(--m4p-s4) + 16px); }
+}

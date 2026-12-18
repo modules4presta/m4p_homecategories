@@ -10,17 +10,9 @@
         <source>Home catalogue</source>
         <target state="final">Katalog na stronie głównej</target>
       </trans-unit>
-      <trans-unit id="01161e4b462833c43c96329941e46f28">
-        <source>Its subcategories show on the home page as departments, each with its own subcategories. Usually the home category of the shop.</source>
-        <target state="final">Na stronie głównej pokażą się jej podkategorie jako działy, każdy ze swoimi podkategoriami. Zwykle kategoria główna sklepu.</target>
-      </trans-unit>
       <trans-unit id="52b68aaa602d202c340d9e4e9157f276">
         <source>Parent category</source>
         <target state="final">Kategoria nadrzędna</target>
-      </trans-unit>
-      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
-        <source>Save</source>
-        <target state="final">Zapisz</target>
       </trans-unit>
       <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
         <source>Settings</source>
@@ -33,6 +25,194 @@
       <trans-unit id="9f9e1e06a7c0692b881fead2e7032f8c">
         <source>Shows the catalogue departments with a thumbnail, subcategories and product count on the home page.</source>
         <target state="final">Pokazuje działy katalogu z miniaturą, podkategoriami i liczbą produktów.</target>
+      </trans-unit>
+      <trans-unit id="2e44a5afa5ff6afd4479bc765f034763">
+        <source>Changed fields: %count%</source>
+        <target>Zmienione pola: %count%</target>
+      </trans-unit>
+      <trans-unit id="c112bb3542e98308d12d5ecb10a67abc">
+        <source>Changes</source>
+        <target>Zmiany</target>
+      </trans-unit>
+      <trans-unit id="b9f5c797ebbf55adccdd8539a65a0241">
+        <source>Disabled</source>
+        <target>Wyłączony</target>
+      </trans-unit>
+      <trans-unit id="98313f623bb6f464b9a154eca0b99bf3">
+        <source>Discard changes</source>
+        <target>Odrzuć zmiany</target>
+      </trans-unit>
+      <trans-unit id="5b6cf869265c13af8566f192b4ab3d2a">
+        <source>Documentation</source>
+        <target>Dokumentacja</target>
+      </trans-unit>
+      <trans-unit id="ce2c8aed9c2fa0cfbed56cbda4d8bf07">
+        <source>Empty</source>
+        <target>Pusty</target>
+      </trans-unit>
+      <trans-unit id="aaa64ffb7fd7fac45a954fbe05f82a97">
+        <source>Empty languages: %count%</source>
+        <target>Puste języki: %count%</target>
+      </trans-unit>
+      <trans-unit id="00d23a76e43b46dae9ec7aa9dcbebb32">
+        <source>Enabled</source>
+        <target>Włączony</target>
+      </trans-unit>
+      <trans-unit id="b5575ccbb46aebc720b22100e45be3f1">
+        <source>Field language</source>
+        <target>Język pola</target>
+      </trans-unit>
+      <trans-unit id="c18403eaa3188813f628bb7c917f03e8">
+        <source>Filled in</source>
+        <target>Wypełniony</target>
+      </trans-unit>
+      <trans-unit id="5999b8900bb8b90cfa1af137d355ff14">
+        <source>Fine</source>
+        <target>W porządku</target>
+      </trans-unit>
+      <trans-unit id="0101316665d4f82adaa26d86fbbb2d6e">
+        <source>Heading</source>
+        <target>Nagłówek</target>
+      </trans-unit>
+      <trans-unit id="6a26f548831e6a8c26bfbbd9f6ec61e0">
+        <source>Help</source>
+        <target>Pomoc</target>
+      </trans-unit>
+      <trans-unit id="7acdf85c69cc3c5305456a293524386e">
+        <source>Hidden</source>
+        <target>Ukryta</target>
+      </trans-unit>
+      <trans-unit id="a82be0f551b8708bc08eb33cd9ded0cf">
+        <source>Information</source>
+        <target>Informacja</target>
+      </trans-unit>
+      <trans-unit id="47ce62915ed55c7b8da0539e747b84a7">
+        <source>Module state</source>
+        <target>Stan modułu</target>
+      </trans-unit>
+      <trans-unit id="bafd7322c6e97d25b6299b5d6fe8920b">
+        <source>No</source>
+        <target>Nie</target>
+      </trans-unit>
+      <trans-unit id="daa6b483e9f6ca081ec7e0b4a352f9e9">
+        <source>Save changes</source>
+        <target>Zapisz zmiany</target>
+      </trans-unit>
+      <trans-unit id="eedf6b8bfc83284c3294ec4b38188e8a">
+        <source>Saving…</source>
+        <target>Zapisywanie…</target>
+      </trans-unit>
+      <trans-unit id="4c41e0bd957698b58100a5c687d757d9">
+        <source>Select all</source>
+        <target>Zaznacz wszystkie</target>
+      </trans-unit>
+      <trans-unit id="42ffc0d055dd635b2658500500851838">
+        <source>Selected %checked% of %total%</source>
+        <target>Zaznaczono %checked% z %total%</target>
+      </trans-unit>
+      <trans-unit id="a1921ede72e1b8f5c0a39c77ad1865b4">
+        <source>Shown</source>
+        <target>Widoczna</target>
+      </trans-unit>
+      <trans-unit id="b78a3223503896721cca1303f776159b">
+        <source>Title</source>
+        <target>Tytuł</target>
+      </trans-unit>
+      <trans-unit id="092671d6fbcfa9171424fcc805c6ac4a">
+        <source>Up to date</source>
+        <target>Aktualna wersja</target>
+      </trans-unit>
+      <trans-unit id="0d86333ae2b21542e7f43adba70744af">
+        <source>Updates: not checked</source>
+        <target>Aktualizacje: nie sprawdzono</target>
+      </trans-unit>
+      <trans-unit id="93cba07454f06a4a960172bbd6e2a435">
+        <source>Yes</source>
+        <target>Tak</target>
+      </trans-unit>
+      <trans-unit id="fdba4746e8ed1ba8694393b0be6848c3">
+        <source>of %total%</source>
+        <target>z %total%</target>
+      </trans-unit>
+      <trans-unit id="df801e5add2b7ff1a32ffbbb1af4afce">
+        <source>Add the photo in the category</source>
+        <target>Dodaj zdjęcie w kategorii</target>
+      </trans-unit>
+      <trans-unit id="1aef6ab2efd255ec68d1447fbb173b97">
+        <source>Category: %name%</source>
+        <target>Kategoria: %name%</target>
+      </trans-unit>
+      <trans-unit id="3bf542e2a663c67e0286057f3292f651">
+        <source>Department photos</source>
+        <target>Zdjęcia działów</target>
+      </trans-unit>
+      <trans-unit id="c8cf2b64be19b0234578a5b582f86a87">
+        <source>Departments</source>
+        <target>Działy</target>
+      </trans-unit>
+      <trans-unit id="f695640d67f0e47bb9704eb9516beba9">
+        <source>Departments without a photo: %count%</source>
+        <target>Działy bez zdjęcia: %count%</target>
+      </trans-unit>
+      <trans-unit id="77760705b0499c302bc3f1c5a176c804">
+        <source>Empty: the section has no title.</source>
+        <target>Puste pole: sekcja bez tytułu.</target>
+      </trans-unit>
+      <trans-unit id="0c63efe9bc0cf85d29ddbd3e198584a5">
+        <source>Its subcategories are the departments, in the order of the category tree. Usually the home category. After a change of the category the list below shows after saving.</source>
+        <target>Jej podkategorie są działami, w kolejności drzewa kategorii. Zwykle kategoria główna sklepu. Po zmianie kategorii lista działów poniżej odświeży się po zapisaniu.</target>
+      </trans-unit>
+      <trans-unit id="3b4836a97d69d11cad15c98b1756d9a7">
+        <source>Section heading</source>
+        <target>Nagłówek sekcji</target>
+      </trans-unit>
+      <trans-unit id="b2719315587d0206810a126d7f617782">
+        <source>Section on the home page</source>
+        <target>Sekcja na stronie głównej</target>
+      </trans-unit>
+      <trans-unit id="cd0401adb52c5efa9ec904173b8fb429">
+        <source>Text of the link to the whole catalogue</source>
+        <target>Tekst linku do całego katalogu</target>
+      </trans-unit>
+      <trans-unit id="179238af9cc59b8abab3a7f43a8fa32b">
+        <source>The catalogue departments with a photo and their subcategories on the home page.</source>
+        <target>Działy katalogu ze zdjęciem i podkategoriami na stronie głównej.</target>
+      </trans-unit>
+      <trans-unit id="19228bb3f96dcc4ca1aa3f884ffc47d7">
+        <source>The chosen category has no active subcategories, so the section is not shown.</source>
+        <target>Wybrana kategoria nie ma aktywnych podkategorii, więc sekcja nie jest wyświetlana.</target>
+      </trans-unit>
+      <trans-unit id="26f022b385e7b7b7f36983a3bf972c91">
+        <source>The link leads to the parent category. Empty: no link.</source>
+        <target>Link prowadzi do kategorii nadrzędnej. Puste pole: bez linku.</target>
+      </trans-unit>
+      <trans-unit id="67c91fe1d7936fe255c75c2c688a4af5">
+        <source>The section is not shown</source>
+        <target>Sekcja nie jest wyświetlana</target>
+      </trans-unit>
+      <trans-unit id="52e833ca1c5e8c6728d2030d6008e31c">
+        <source>Where the departments come from</source>
+        <target>Skąd pochodzą działy</target>
+      </trans-unit>
+      <trans-unit id="ef2efe808c8a85ab37095e2681ca1789">
+        <source>Departments and subcategories on the home page</source>
+        <target>Działy i podkategorie na stronie głównej</target>
+      </trans-unit>
+      <trans-unit id="da7c166f2a1900b23022956c9c688026">
+        <source>Subcategories: %checked% of %total%</source>
+        <target>Podkategorie: %checked% z %total%</target>
+      </trans-unit>
+      <trans-unit id="c821231dfb94125e494adf4ba5a7533f">
+        <source>No subcategories</source>
+        <target>Brak podkategorii</target>
+      </trans-unit>
+      <trans-unit id="16a81dd64b72ce399a8d59b976262e2b">
+        <source>An unticked department leaves the page with its subcategories. A new category shows on the page until it is unticked here.</source>
+        <target>Odznaczony dział znika ze strony razem z podkategoriami. Nowa kategoria pojawia się na stronie, dopóki nie zostanie tu odznaczona.</target>
+      </trans-unit>
+      <trans-unit id="83cb5b4f508d836f2b84b9e856a4f487">
+        <source>Version %version% available</source>
+        <target state="final">Dostępna wersja %version%</target>
       </trans-unit>
     </body>
   </file>
